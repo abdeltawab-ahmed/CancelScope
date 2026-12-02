@@ -1,0 +1,6 @@
+suggestion,column_check,counts_and_rates,wording_check,verdict
+Hotel cancellation rates differ,hotel and is_canceled exist,"City n=79,330, Resort n=40,060; p=0",Association only; no causal wording,SUPPORTED as exploratory
+Longer lead-time bands have higher rates,lead_time and is_canceled exist,"Endpoint rates 9.6% (n=19,746) to 67.7% (n=3,148)",Direction checked; not described as a cause,SUPPORTED as exploratory
+Non-refundable rate is lower than no-deposit rate,deposit_type and is_canceled exist,"2017 Jan-Aug n=4,126 vs 36,534; one-sided p=1",Reworded as observed association,EXPLORATORY
+Market segment rates differ,market_segment and is_canceled exist,"2-56,477 per segment; chi-square p=0",Association phrasing; no causal claim,SUPPORTED as exploratory
+Company identifier defines high-cancellation groups,company exists,"Nonmissing 6,797/119,390; 352 identifier values","‘Defines risk’ overstates an observational, mostly missing identifier","REJECTED: 112,593 missing values; sparse IDs; excluded"
